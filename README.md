@@ -44,6 +44,16 @@ The UI has two options at the top (switching with a capsule selector rather than
 
 The sidebar has a "Start a new conversation" button to clear the chat, plus a **Previous chats** list to reopen earlier conversations. Chats are saved locally in `.chat_history.json` (ignored by git), and the open conversation is remembered in the page URL (`?thread=...`), so refreshing the page keeps your chat history and the agent's memory. Delete `.chat_history.json` to erase saved chats. The model is read from `MODEL` in `.env`. The strict topic filter uses Gemini thinking; set `SCOPE_THINKING_LEVEL` (`minimal`, `low`, `medium`, `high`, `xhigh`) in `.env` to change it (default `low`).
 
+## Check the assignment steps
+
+With the virtual environment active and `.env` configured, run:
+
+```bash
+python check_steps.py
+```
+
+It exercises the three tools directly (Step 1), asks the four memory questions on `thread_id="student-1"` and prints every tool call and result (Step 2), shows that `thread_id="student-2"` does not know the name, and generates a typed `StudyPlan` (Step 3). It makes a few real API calls to your configured model.
+
 ## What maps to the slides
 
 - Slide 25: `@tool` functions and sample data.
