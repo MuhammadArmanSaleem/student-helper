@@ -1,0 +1,8 @@
+.env
+.env.local
+.venv/
+venv/
+__pycache__/
+*.pyc
+.chat_history.json
+.chat_history.json.tmp

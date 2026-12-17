@@ -1,0 +1,7 @@
+langchain>=1,<2
+langchain-openai>=1,<2
+langgraph>=1,<2
+python-dotenv>=1,<2
+pydantic>=2,<3
+langchain-google-genai
+streamlit>=1.40,<2
